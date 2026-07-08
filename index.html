@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boulangerie - Artisan Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🥐</span>
+                <span class="logo-text">Boulangerie</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="Shopping cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-count">3</span>
+                </button>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Fresh Baked Daily</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Handcrafted</span>
+                    <span class="title-line highlight">Artisan Bread</span>
+                    <span class="title-line">&amp; Pastries</span>
+                </h1>
+                <p class="hero-description">
+                    Experience the warmth of freshly baked goods made with love, 
+                    tradition, and the finest ingredients sourced from local farms.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn-primary">
+                        <span>Explore Menu</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                    <button class="btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3"/>
+                        </svg>
+                        <span>Watch Story</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Varieties</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">12K</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Rating ⭐</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-circle"></div>
+                <div class="hero-circle-inner"></div>
+                <div class="floating-item item-1">🥖</div>
+                <div class="floating-item item-2">🍞</div>
+                <div class="floating-item item-3">🥐</div>
+                <div class="floating-item item-4">🧁</div>
+                <div class="floating-item item-5">🍩</div>
+                <div class="floating-item item-6">🥯</div>
+                <div class="hero-main-product">
+                    <div class="main-product-glow"></div>
+                    <span class="main-emoji">🎂</span>
+                </div>
+                <div class="price-tag">
+                    <span class="price-from">from</span>
+                    <span class="price-amount">$4.99</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="categories-grid">
+                <div class="category-card" data-aos="fade-up">
+                    <div class="category-icon">🥖</div>
+                    <h3>Breads</h3>
+                    <p>12 items</p>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-delay="100">
+                    <div class="category-icon">🥐</div>
+                    <h3>Pastries</h3>
+                    <p>18 items</p>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-delay="200">
+                    <div class="category-icon">🎂</div>
+                    <h3>Cakes</h3>
+                    <p>8 items</p>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-delay="300">
+                    <div class="category-icon">🍪</div>
+                    <h3>Cookies</h3>
+                    <p>15 items</p>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-delay="400">
+                    <div class="category-icon">🧁</div>
+                    <h3>Cupcakes</h3>
+                    <p>10 items</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Products</span>
+                <h2 class="section-title">Fresh From the Oven</h2>
+                <p class="section-subtitle">Each item is baked with passion using time-honored recipes</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image" style="background: linear-gradient(135deg, #FFF3E0, #FFE0B2);">
+                        <span class="product-emoji">🥐</span>
+                        <div class="product-badge">Popular</div>
+                        <button class="add-to-cart" aria-label="Add to cart">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span>⭐ 4.9</span>
+                            <span class="review-count">(128)</span>
+                        </div>
+                        <h3 class="product-name">Butter Croissant</h3>
+                        <p class="product-desc">Flaky, golden layers of buttery perfection</p>
+                        <div class="product-footer">
+                            <span class="product-price">$3.99</span>
+                            <span class="product-weight">80g</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-delay="100">
+                    <div class="product-image" style="background: linear-gradient(135deg, #F3E5F5, #E1BEE7);">
+                        <span class="product-emoji">🎂</span>
+                        <div class="product-badge new">New</div>
+                        <button class="add-to-cart" aria-label="Add to cart">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span>⭐ 5.0</span>
+                            <span class="review-count">(86)</span>
+                        </div>
+                        <h3 class="product-name">Berry Bliss Cake</h3>
+                        <p class="product-desc">Layers of vanilla sponge with fresh berries</p>
+                        <div class="product-footer">
+                            <span class="product-price">$24.99</span>
+                            <span class="product-weight">1.2kg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-delay="200">
+                    <div class="product-image" style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9);">
+                        <span class="product-emoji">🥖</span>
+                        <button class="add-to-cart" aria-label="Add to cart">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span>⭐ 4.8</span>
+                            <span class="review-count">(204)</span>
+                        </div>
+                        <h3 class="product-name">Sourdough Baguette</h3>
+                        <p class="product-desc">Crispy crust, soft interior, 24hr ferment</p>
+                        <div class="product-footer">
+                            <span class="product-price">$5.49</span>
+                            <span class="product-weight">350g</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-delay="300">
+                    <div class="product-image" style="background: linear-gradient(135deg, #FFF8E1, #FFECB3);">
+                        <span class="product-emoji">🧁</span>
+                        <div class="product-badge">Best Seller</div>
+                        <button class="add-to-cart" aria-label="Add to cart">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span>⭐ 4.9</span>
+                            <span class="review-count">(312)</span>
+                        </div>
+                        <h3 class="product-name">Velvet Cupcake</h3>
+                        <p class="product-desc">Red velvet with cream cheese frosting</p>
+                        <div class="product-footer">
+                            <span class="product-price">$4.49</span>
+                            <span class="product-weight">120g</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-delay="400">
+                    <div class="product-image" style="background: linear-gradient(135deg, #EFEBE9, #D7CCC8);">
+                        <span class="product-emoji">🍩</span>
+                        <button class="add-to-cart" aria-label="Add to cart">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span>⭐ 4.7</span>
+                            <span class="review-count">(95)</span>
+                        </div>
+                        <h3 class="product-name">Glazed Donut</h3>
+                        <p class="product-desc">Classic ring donut with vanilla glaze</p>
+                        <div class="product-footer">
+                            <span class="product-price">$2.99</span>
+                            <span class="product-weight">90g</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-delay="500">
+                    <div class="product-image" style="background: linear-gradient(135deg, #E3F2FD, #BBDEFB);">
+                        <span class="product-emoji">🍪</span>
+                        <button class="add-to-cart" aria-label="Add to cart">+</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <span>⭐ 4.8</span>
+                            <span class="review-count">(156)</span>
+                        </div>
+                        <h3 class="product-name">Chocolate Chip Cookie</h3>
+                        <p class="product-desc">Chunky dark chocolate, chewy center</p>
+                        <div class="product-footer">
+                            <span class="product-price">$1.99</span>
+                            <span class="product-weight">65g</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Feature Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="about-image-wrapper">
+                        <div class="about-circle"></div>
+                        <span class="about-emoji">👨‍🍳</span>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">25+</span>
+                        <span class="exp-text">Years of Baking Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Our Story</span>
+                    <h2 class="section-title">Baked With Love Since 1998</h2>
+                    <p class="about-text">
+                        What started as a small family kitchen has grown into the neighborhood's 
+                        favorite bakery. Every morning, our master bakers arrive before dawn to craft 
+                        each loaf, pastry, and cake with the same dedication as day one.
+                    </p>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">🌾</div>
+                            <div>
+                                <h4>Organic Ingredients</h4>
+                                <p>Locally sourced, always fresh</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🤲</div>
+                            <div>
+                                <h4>Handmade Daily</h4>
+                                <p>No preservatives, no shortcuts</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🚚</div>
+                            <div>
+                                <h4>Fast Delivery</h4>
+                                <p>Fresh to your door in 30 min</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card" data-aos="fade-up">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The croissants are absolutely divine! Perfectly flaky and buttery. I drive 20 minutes just to get my morning fix."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">SM</div>
+                        <div>
+                            <h4>Sarah Mitchell</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card featured" data-aos="fade-up" data-delay="100">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Ordered a custom birthday cake and it exceeded all expectations. Beautiful design, incredible taste. The whole family loved it!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">JD</div>
+                        <div>
+                            <h4>James Donovan</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card" data-aos="fade-up" data-delay="200">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best sourdough in the city, hands down. The 24-hour ferment really makes a difference. Crusty outside, pillowy inside."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">EK</div>
+                        <div>
+                            <h4>Emma Kim</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card" data-aos="zoom-in">
+                <div class="cta-bg-elements">
+                    <span class="cta-float cta-float-1">🥐</span>
+                    <span class="cta-float cta-float-2">🍞</span>
+                    <span class="cta-float cta-float-3">🧁</span>
+                    <span class="cta-float cta-float-4">🍪</span>
+                </div>
+                <h2>Get 20% Off Your First Order</h2>
+                <p>Sign up for our newsletter and receive a special welcome discount</p>
+                <form class="cta-form" onsubmit="event.preventDefault(); handleSubscribe();">
+                    <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🥐</span>
+                        <span class="logo-text">Boulangerie</span>
+                    </a>
+                    <p>Handcrafted baked goods made with love and the finest ingredients since 1998.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">👤</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Locations</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <p>123 Baker Street<br>Pastry Town, PT 12345</p>
+                    <p>Open Daily: 6AM - 8PM</p>
+                    <p>📞 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Boulangerie. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
