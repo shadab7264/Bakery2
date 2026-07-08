@@ -1,5 +1,4 @@
-# Stop on error
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Continue"
 
 Write-Host "===================================================" -ForegroundColor Yellow
 Write-Host "  Pushing Bakery (Static Site) to GitHub" -ForegroundColor Yellow
